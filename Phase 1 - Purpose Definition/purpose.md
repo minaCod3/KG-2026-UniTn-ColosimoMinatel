@@ -1,0 +1,6 @@
+# Purpose – Scenarios
+
+1. **Student Commuting & Housing Selection:** A university student, Davide, wants to live outside the main cities to save on rent. He needs to identify municipalities or towns outside Trento and Rovereto that have a train station offering direct rail connections to both cities.
+2. **Family Relocation & School Services Check:** A young couple, Mario and Maria, are evaluating where to buy a home for their family. Their son uses a wheelchair, so they need to find residential areas well-served by accessible public transit and close to middle schools, high schools and vocational centres, particularly facilities specialising in hospitality education.
+3. **Transit Connectivity & Redundancy Analysis:** A public transit planner, Giovanni, is reviewing the coverage of secondary and higher education. He needs to analyze how high schools and university departments are connected to the public transport network, assessing the number of serving lines (redundancy) and service frequency.
+4. **Educational Desert Identification:** A political candidate and policy analyst, Carlo, is evaluating territorial equity in education. He needs to identify municipalities or areas ("educational deserts") that lack local schools of a given level and have no direct public transit routes connecting them to nearby educational facilities.
