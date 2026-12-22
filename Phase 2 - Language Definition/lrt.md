@@ -11,8 +11,8 @@ Glosses marked with (*) are ours.
 | UKC-43985 | EducationalFacility | under `ltlo:education`; `schema:EducationalOrganization` | an institution dedicated to education |
 | UKC-45672 | Stop | under `ltlo:transport`; `gtfs:Stop` | a spot where something halts or pauses |
 | UKC-45118 | BusStop | `ltlo:bus_stop`; `schema:BusStop` | a place on a bus route where buses stop to discharge and take on passengers |
-| UKC-21898 | TrainStation | under `ltlo:transport`; `schema:TrainStation` | terminal where trains load or unload passengers or goods |
-| UKC-45485 | Route | LTLO *route*; `gtfs:Route` | an established line of travel or access |
+| UKC-21898 | TrainStation | under `ltlo:transport` (through Stop); `schema:TrainStation` | terminal where trains load or unload passengers or goods |
+| UKC-45485 | Route | `ltlo:route`; `gtfs:Route` | an established line of travel or access |
 | `gtfs:Trip` | Trip | —; `gtfs:Trip` | A single scheduled run of a vehicle along a route. (*) |
 | `gtfs:StopTime` | StopTime | —; `gtfs:StopTime` | The scheduled passage of a trip at a stop, with its arrival and departure time. (*) |
 | UKC-34212 | ServiceCalendar | —; `gtfs:Service` | a schedule listing events and the times at which they will take place |
@@ -52,8 +52,8 @@ Glosses marked with (*) are ours.
 | UKC-38423 | has_identifier | `schema:identifier` | a symbol that establishes the identity of the one bearing it |
 | UKC-2 | has_name | `ltlo:name`; `schema:name` | a language unit by which a person or thing is known |
 | UKC-45004 | has_address | `schema:address` | the place where a person or organization can be found or communicated with |
-| UKC-45423 | has_latitude | part of `ltlo:st_astext`; `schema:latitude` | the angular distance between an imaginary line around a heavenly body parallel to its equator and the equator itself |
-| UKC-45429 | has_longitude | part of `ltlo:st_astext`; `schema:longitude` | the angular distance between a point on any meridian and the prime meridian at Greenwich |
+| UKC-45423 | has_latitude | part of `ltlo:coordinates`; `schema:latitude` | the angular distance between an imaginary line around a heavenly body parallel to its equator and the equator itself |
+| UKC-45429 | has_longitude | part of `ltlo:coordinates`; `schema:longitude` | the angular distance between a point on any meridian and the prime meridian at Greenwich |
 | UKC-31362 | has_schoolType | — | a subdivision of a particular kind of thing |
 | TEF26-07 | has_unitType | — | The type of a university structure: department or university centre. (*) |
 | `gtfs:code` | has_stopCode | `gtfs:code` | The short code that identifies a stop to passengers. (*) |

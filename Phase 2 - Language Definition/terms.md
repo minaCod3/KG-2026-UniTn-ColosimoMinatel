@@ -41,3 +41,4 @@ Labels in parentheses were data properties in the Purpose Definition.
 | school level, route type, wheelchair boarding, wheelchair accessible | — | became object properties |
 | measurement unit | — | removed; the unit is in the gloss of has_walkingDistance |
 | unit type | has_unitType (EducationalFacility) | retained for D4 |
+| address (of Place) | has_address (EducationalFacility) | moved; no transport feed gives the address of a stop |
