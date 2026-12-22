@@ -1,0 +1,44 @@
+has_identifier,has_shortName,has_longName,has_routeType,has_agency
+d2:396,3,Cortesano Gardolo P.Dante Villazzano 3,gtfs:Bus,agency:trentinotrasporti
+d2:400,5,Piazza Dante P.Fiera Povo Oltrecastello,gtfs:Bus,agency:trentinotrasporti
+d2:402,7,Canova Melta Piazza Dante Gocciadoro,gtfs:Bus,agency:trentinotrasporti
+d2:404,8,Centochiavi Piazza Dante Mattarello,gtfs:Bus,agency:trentinotrasporti
+d2:406,9,P.Dante S.Donà Cognola Villamontagna,gtfs:Bus,agency:trentinotrasporti
+d2:408,10,P.Dante Martignano Cognola / Montevaccino,gtfs:Bus,agency:trentinotrasporti
+d2:425,11,Dogana Ftm Via Brennero Gardolo Spini,gtfs:Bus,agency:trentinotrasporti
+d2:466,13,P.Dante Rosmini S.Rocco Povo Polo Soc.,gtfs:Bus,agency:trentinotrasporti
+d2:478,15,Dogana Ftm Interporto Spini Di Gardolo,gtfs:Bus,agency:trentinotrasporti
+d2:484,16,Centochiavi Martignano Cognola Povo,gtfs:Bus,agency:trentinotrasporti
+d2:512,7,Moietto Rosmini Campana Dei Caduti,gtfs:Bus,agency:trentinotrasporti
+d2:533,C,"Rsa ""S.Bart."" ""Angeli Custodi"" Laste",gtfs:Bus,agency:trentinotrasporti
+d2:535,5/,P.Dante P.Fiera Università Mesiano Povo,gtfs:Bus,agency:trentinotrasporti
+d2:536,1,Ospedale P.Dante Sopramonte,gtfs:Bus,agency:trentinotrasporti
+d2:538,2,Piedic. Stazione Osp.S.Chiara Regione Piedic.,gtfs:Bus,agency:trentinotrasporti
+d2:539,4,Gardolo Roncafort Stazione V.Deg. Mad.Bianca,gtfs:Bus,agency:trentinotrasporti
+d2:541,6,Vela P.Dante Villazzano Grotta,gtfs:Bus,agency:trentinotrasporti
+d2:562,A,Brione Cesari Ospedale Podesta' Brione,gtfs:Bus,agency:trentinotrasporti
+d2:563,B,Ossario Osp. S.Giorgio Osp. Ossario,gtfs:Bus,agency:trentinotrasporti
+d2:566,AB,Via Magazol S.Giorgio Cornacalda,gtfs:Bus,agency:trentinotrasporti
+d2:568,G,Gardolo Gardolo Di Mezzo E Spini,gtfs:Bus,agency:trentinotrasporti
+d2:570,CM,Povo Borino Celva Passo Cimirlo,gtfs:Bus,agency:trentinotrasporti
+d2:578,1,(Volano) Bettini Staz. Lizzana Marco,gtfs:Bus,agency:trentinotrasporti
+d2:580,6,Costa Corso Rosmini S.Giorgio/Ospedale,gtfs:Bus,agency:trentinotrasporti
+d2:582,2,Nomi Villa Lagarina Stazione Mori,gtfs:Bus,agency:trentinotrasporti
+d2:590,3,03 Peders. Brione Stazione Isera (Lenzima),gtfs:Bus,agency:trentinotrasporti
+d2:592,4,Villa Lag. Brione Staz. Isera Lenzima,gtfs:Bus,agency:trentinotrasporti
+d2:594,5,Ospedale Stazione Isera Villa Lagar.,gtfs:Bus,agency:trentinotrasporti
+d2:598,V,Volano Besen. Call. Nomi Pomarolo,gtfs:Bus,agency:trentinotrasporti
+d2:601,P,Castellano Molini Villa Lagarina,gtfs:Bus,agency:trentinotrasporti
+d2:602,S,Savignano Pomarolo,gtfs:Bus,agency:trentinotrasporti
+d2:607,L1,01 Lavis Pressano Nave S.Felice Sorni,gtfs:Bus,agency:trentinotrasporti
+d2:610,L3,03 Lavis Stazione Fs,gtfs:Bus,agency:trentinotrasporti
+d2:612,L4,04 Lavis Zona Industriale Lavis,gtfs:Bus,agency:trentinotrasporti
+d2:613,L2,02 Lavis Pressano Masi Sp.131 Sorni,gtfs:Bus,agency:trentinotrasporti
+d2:615,M,P.Dante V.Cervara Montevaccino,gtfs:Bus,agency:trentinotrasporti
+d2:621,N,Zuffo Via Rosmini Italcementi,gtfs:Bus,agency:trentinotrasporti
+d2:623,19,Stazione Buc M.Baldo Muse Regione,gtfs:Bus,agency:trentinotrasporti
+d2:624,12,P.Dante V.Ghiaie Ravina Romagnano,gtfs:Bus,agency:trentinotrasporti
+d2:626,14,P.Dante Via Sanseverino Belvedere,gtfs:Bus,agency:trentinotrasporti
+d2:629,17,Dogana Ftm V.Bolzano Lavis Lavis Ftm,gtfs:Bus,agency:trentinotrasporti
+d2:634,18,P.Dante Ospedale V.Fersina Lidorno,gtfs:Bus,agency:trentinotrasporti
+d2:636,C,Stazione Fs Clinica Solatrix,gtfs:Bus,agency:trentinotrasporti

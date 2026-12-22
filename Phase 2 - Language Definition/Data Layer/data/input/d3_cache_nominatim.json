@@ -1,0 +1,1227 @@
+{
+  "Via Stazione Mori, 10 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Al Torrione, 10 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0650542,
+    "Longitude": 11.1222431,
+    "MatchedAddress": "Scuola dell'Infanzia \"Torrione\", 10, Via al Torrione, San Giuseppe, San Giuseppe - Santa Chiara, Sardagna, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Del Castel, 1/A 38123, TRENTO, Trentino, Italy": {
+    "Latitude": 46.006345,
+    "Longitude": 11.1302442,
+    "MatchedAddress": "Scuola dell'Infanzia \"Il Castello\", 1a, Via del Castèl, Dezima, Mattarello di Sopra, Mattarello, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38123, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via de Magoa, 24 38032, CANAZEI - CIANACEI, Trentino, Italy": {
+    "Latitude": 46.4780723,
+    "Longitude": 11.7654713,
+    "MatchedAddress": "Via di Magoa/ Strèda de Magoa, Canazei, Comun General de Fascia, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38036, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Strada Dolomites, 19 38030, SORAGA - SORAGA, Trentino, Italy": {
+    "Latitude": 46.3950696,
+    "Longitude": 11.6654641,
+    "MatchedAddress": "Scolina de Soraga, 19, Strada Dolomites, Soraga, Soraga di Fassa, Comun General de Fascia, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38030, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Per Belvedere, 8 38123, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0387568,
+    "Longitude": 11.1077405,
+    "MatchedAddress": "8, Via per Belvedere, Belvedere, Ravina Romagnano, Ravina, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38123, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Piazza S Lorenzo, 2 38010, CAVEDAGO, Trentino, Italy": {
+    "Latitude": 46.1835164,
+    "Longitude": 11.0271918,
+    "MatchedAddress": "Scuola dell'Infanzia di Cavedago L'albero azzurro, 2, Piazza San Lorenzo, Maso Mattè, Cavedago, Comunità della Paganella, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38010, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Dallafior, 36 38023, CLES, Trentino, Italy": {
+    "Latitude": 46.3634967,
+    "Longitude": 11.0385106,
+    "MatchedAddress": "36, Via Eugenio Dallafior, Pez, Maiano, Cles, Comunità della Val di Non, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38028, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Delle Scuole - Cunevo, 6 38010, CONTÁ, Trentino, Italy": {
+    "Latitude": 46.2852777,
+    "Longitude": 11.0377075,
+    "MatchedAddress": "Via Delle Scuole, Cunevo, Contà, Comunità della Val di Non, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38093, Italia",
+    "MatchType": "unclassified",
+    "MatchClass": "highway"
+  },
+  "Via Fratelli Pinamonti - Rallo - Tassullo, 38019, VILLE D'ANAUNIA, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Canestrini, 9/A 38028, NOVELLA, Trentino, Italy": {
+    "Latitude": 46.3940639,
+    "Longitude": 11.0528838,
+    "MatchedAddress": "Scuola dell'Infanzia di Revò \"I girasoli\", 9/A, Via Giovanni Canestrini, Predazzol, Revò, Novella, Comunità della Val di Non, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38028, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Villotta, 10 38030, ROVERE' DELLA LUNA, Trentino, Italy": {
+    "Latitude": 46.2496968,
+    "Longitude": 11.1715065,
+    "MatchedAddress": "scuola dell'infanzia di Roverè della Luna, 10, Via Villotta, Roveré della Luna, Comunità Rotaliana-Königsberg, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38030, Italia",
+    "MatchType": "yes",
+    "MatchClass": "building"
+  },
+  "Piazza Anaunia, 2 38010, SPORMINORE, Trentino, Italy": {
+    "Latitude": 46.2371,
+    "Longitude": 11.0305577,
+    "MatchedAddress": "Scuola dell'Infanzia di Sporminore \"Fratelli Remondini\", 2, Piazza Anaunia, Sporminore, Comunità della Val di Non, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38010, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Castel Vervassium - Vervo, 7 38012, PREDAIA, Trentino, Italy": {
+    "Latitude": 46.3079965,
+    "Longitude": 11.1214458,
+    "MatchedAddress": "7, Via Castel Vervassium, Vervò, Predaia, Comunità della Val di Non, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38012, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Dei Baschenis, 3 38020, PELLIZZANO, Trentino, Italy": {
+    "Latitude": 46.3100785,
+    "Longitude": 10.7592634,
+    "MatchedAddress": "Via dei Baschenis, Ponte, Termenago, Pellizzano, Comunità della Valle di Sole, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38027, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Via Temanza, 13/C 38051, BORGO VALSUGANA, Trentino, Italy": {
+    "Latitude": 46.0550446,
+    "Longitude": 11.4652734,
+    "MatchedAddress": "Scuola primaria \"Rita Levi Montalcini\", 13/C, Via Tommaso Temanza, Olle, Borgo Valsugana, Comunità Valsugana e Tesino, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38051, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Via Marconi, 17 38020, LIVO, Trentino, Italy": {
+    "Latitude": 46.4054993,
+    "Longitude": 11.019178,
+    "MatchedAddress": "Scuola dell'Infanzia di Livo \"Battito d'ali\", 17, Via Guglielmo Marconi, Varollo, Preghena, Livo, Comunità della Val di Non, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38020, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Verdi, 38 38060, NOGAREDO, Trentino, Italy": {
+    "Latitude": 45.9104075,
+    "Longitude": 11.0229746,
+    "MatchedAddress": "Via Giuseppe Verdi, Sasso, Nogaredo, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38060, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Via III Novembre, 33 38060, CALLIANO, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Chiocchetti, 1 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Monti, 4A 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.9108668,
+    "Longitude": 11.0411128,
+    "MatchedAddress": "Via Padre Faustino Monti, Sant'Ilario, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "unclassified",
+    "MatchClass": "highway"
+  },
+  "Via Berera - Monclassico, 6 38025, DIMARO FOLGARIDA, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Frazione Pracorno, 98/B 38020, RABBI, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Gocciadoro, 84 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0550607,
+    "Longitude": 11.1316043,
+    "MatchedAddress": "Scuola dell'infanzia \"Crosina Sartori\", 84, Via Gocciadoro, Bolghera, Oltrefersina, Villazzano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Vanzetti, 3 38060, BESENELLO, Trentino, Italy": {
+    "Latitude": 45.9431582,
+    "Longitude": 11.1110457,
+    "MatchedAddress": "Scuola dell'infanzia di Besenello, 3, Via Vanzetti, Sottocastello, Besenello, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38060, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Via Kessler, 23 38027, TERZOLAS, Trentino, Italy": {
+    "Latitude": 46.3612864,
+    "Longitude": 10.9266565,
+    "MatchedAddress": "Scuola dell'infanzia di Terzolas, 23, Via Bruno Kessler, Terzolas, Comunità della Valle di Sole, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38027, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "building"
+  },
+  "Via Monsignor Rosati, 6 38010, ROMENO, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Puccini, 26 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.905586,
+    "Longitude": 11.0436843,
+    "MatchedAddress": "Via Giacomo Puccini, Brione, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Frazione Mione, 54 38020, RUMO, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Della Resistenza, 48 38123, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0675138,
+    "Longitude": 11.1617131,
+    "MatchedAddress": "Scuola dell'Infanzia \"Maria Chiara Conotter\", 48, Via della Resistenza, Spré, Oltrecastello, Povo, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38123, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via della Predara, 16 38121, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0743941,
+    "Longitude": 11.126377,
+    "MatchedAddress": "Scuola dell'infanzia \"San Martino\", 16, Via della Predara, San Martino, Centro Storico - Piedicastello, Martignano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38121, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Manzoni, 22 38020, MEZZANA, Trentino, Italy": {
+    "Latitude": 46.3166894,
+    "Longitude": 10.8020407,
+    "MatchedAddress": "22, Via Manzoni, Roncio, Mezzana, Comunità della Valle di Sole, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38027, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Giovanelli, 6 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0645598,
+    "Longitude": 11.1311909,
+    "MatchedAddress": "6, Via Benedetto Giovanelli, Laste, San Giuseppe - Santa Chiara, Villazzano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Maso Lana, 3 38010, RUFFRE' - MENDOLA, Trentino, Italy": {
+    "Latitude": 46.4146643,
+    "Longitude": 11.1774662,
+    "MatchedAddress": "Maso Lana, Ruffré, Ruffré-Mendola, Comunità della Val di Non, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38028, Italia",
+    "MatchType": "hamlet",
+    "MatchClass": "place"
+  },
+  "Via Roma, 83 38024, PEIO, Trentino, Italy": {
+    "Latitude": 46.3478493,
+    "Longitude": 10.6974859,
+    "MatchedAddress": "Scuola Primaria di Cogolo, 83, Via Roma, Celledizzo, Cogolo, Peio, Comunità della Valle di Sole, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38024, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Viale S Lorenzo, 6 38011, SARNONICO, Trentino, Italy": {
+    "Latitude": 46.4194172,
+    "Longitude": 11.1391568,
+    "MatchedAddress": "Viale San Lorenzo, Seio, Sarnonico, Comunità della Val di Non, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38028, Italia",
+    "MatchType": "tertiary",
+    "MatchClass": "highway"
+  },
+  "Via Gramsci, 11 38123, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0531588,
+    "Longitude": 11.1264103,
+    "MatchedAddress": "Scuola dell'infanzia Piccolo Mondo, 11, Via Antonio Gramsci, Clarina, Oltrefersina, Villazzano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38123, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "building"
+  },
+  "Via Paludi, 9/1 38121, TRENTO, Trentino, Italy": {
+    "Latitude": 46.1051935,
+    "Longitude": 11.1070164,
+    "MatchedAddress": "Via Paludi, Canova, Gardolo, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38121, Italia",
+    "MatchType": "unclassified",
+    "MatchClass": "highway"
+  },
+  "Via Dell Asilo, 8 38121, TRENTO, Trentino, Italy": {
+    "Latitude": 46.1004756,
+    "Longitude": 11.1025719,
+    "MatchedAddress": "Scuola dell'Infanzia \"Margit Levinson\", 8, Via dell'Asilo, Canova, Gardolo, Roncafort, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38121, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via dei Caduti di Sardagna, 8 38123, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0637134,
+    "Longitude": 11.0975004,
+    "MatchedAddress": "Scuola dell'infanzia di Sardagna, 8, Via dei Caduti di Sardagna, Sardagna, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38123, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "building"
+  },
+  "Via di Coltura, 3 38123, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0892411,
+    "Longitude": 11.0654308,
+    "MatchedAddress": "Scuola dell'infanzia di Trento Cadine \"Il Melograno\", 3, Via di Coltura, Bondone, Cadine, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38123, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Lagolo - Lasino, 47 38076, MADRUZZO, Trentino, Italy": {
+    "Latitude": 46.025637,
+    "Longitude": 10.9849038,
+    "MatchedAddress": "Via Lagolo, Lasino, Madruzzo, Comunità della Valle dei Laghi, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38076, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Via Pedrini - Calavino, 28 38076, MADRUZZO, Trentino, Italy": {
+    "Latitude": 46.0461661,
+    "Longitude": 10.9861092,
+    "MatchedAddress": "Scuola dell'infanzia di Calavino, 28, Via E. Pedrini, Rione Bagnol, Calavino, Madruzzo, Comunità della Valle dei Laghi, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38076, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Bettini, 3 38123, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0411854,
+    "Longitude": 11.1346272,
+    "MatchedAddress": "Via Angelo Bettini, Man Malpensada, Madonna Bianca, Oltrefersina, San Rocco, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38123, Italia",
+    "MatchType": "unclassified",
+    "MatchClass": "highway"
+  },
+  "Strada Dolomites - Pozza di Fassa, 67 38036, SAN GIOVANNI DI FASSA - SEN JAN, Trentino, Italy": {
+    "Latitude": 46.4279413,
+    "Longitude": 11.6831041,
+    "MatchedAddress": "67, Strada Dolomites, Sèn Jan, Pozza di Fassa - Poza, San Giovanni di Fassa - Sèn Jan, Comun General de Fascia, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38036, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Strada De Bagnes - Pozza di Fassa, 10 38036, SAN GIOVANNI DI FASSA - SEN JAN, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Monsignor Endrici, 23 38122, TRENTO, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Barbacovi, 22 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0647573,
+    "Longitude": 11.12719,
+    "MatchedAddress": "Scuola Secondaria di Primo Grado \"Maria Ausiliatrice\", 22, Via Francesco Barbacovi, San Giuseppe, San Giuseppe - Santa Chiara, Villazzano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Maso Ronca, 1 38050, FIEROZZO - VLARÖTZ, Trentino, Italy": {
+    "Latitude": 46.1090429,
+    "Longitude": 11.3203191,
+    "MatchedAddress": "1, Runker - Maso Ronca, Mitterpèrg - San Felice, Fierozzo - Vlarotz, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38050, Italia",
+    "MatchType": "civic",
+    "MatchClass": "building"
+  },
+  "Via Degasperi - Terlago, 5 38070, VALLELAGHI, Trentino, Italy": {
+    "Latitude": 46.0954272,
+    "Longitude": 11.0444732,
+    "MatchedAddress": "5, Via A. Degasperi, Terlago, Vallelaghi, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38096, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Monti, 1 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.9117604,
+    "Longitude": 11.0419398,
+    "MatchedAddress": "Istituto Tecnico Tecnologico Guglielmo Marconi, 1, Via Padre Faustino Monti, Sant'Ilario, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Corso Bettini, 31 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8923829,
+    "Longitude": 11.0439137,
+    "MatchedAddress": "Palazzo Fedrigotti, 31, Corso Bettini, Santa Maria, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Alle Campanelle, 23 38121, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0726089,
+    "Longitude": 11.145465,
+    "MatchedAddress": "Via alle Campanelle, San Donà, Argentario, Povo, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38121, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Viale Bolognini, 88 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0637348,
+    "Longitude": 11.136286,
+    "MatchedAddress": "Liceo Scientifico Galileo Galilei, 88, Viale Nepomuceno Bolognini, Bolghera, Oltrefersina, Villazzano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Largo Medaglie D Oro, 9 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0563143,
+    "Longitude": 11.1332823,
+    "MatchedAddress": "Ospedale Santa Chiara, 9, Largo Medaglie d'Oro, Bolghera, Oltrefersina, Villazzano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "hospital",
+    "MatchClass": "amenity"
+  },
+  "Via Malfatti, 2 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0610387,
+    "Longitude": 11.1257856,
+    "MatchedAddress": "Liceo delle Scienze Umane \"Antonio Rosmini\", 2, Via Bartolomeo Malfatti, San Giuseppe, San Giuseppe - Santa Chiara, Villazzano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Corso Bettini, 71 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8968316,
+    "Longitude": 11.0444864,
+    "MatchedAddress": "Collegio Arcivescovile Dame Inglesi Rovereto, 71, Corso Bettini, Brione, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "school",
+    "MatchClass": "building"
+  },
+  "Via G.B. Adami, 10 38060, POMAROLO, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via del Municipio Vecchio, 2 38042, BASELGA DI PINE', Trentino, Italy": {
+    "Latitude": 46.1325302,
+    "Longitude": 11.241071,
+    "MatchedAddress": "Scuola dell'infanzia di Baselga di Pinè, 2, Via del Municipio Vecchio, Gardizzola, Marini, Baselga di Piné, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38042, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Al Castello - Vigolo Vattaro, 10 38049, ALTOPIANO DELLA VIGOLANA, Trentino, Italy": {
+    "Latitude": 46.0055054,
+    "Longitude": 11.2051213,
+    "MatchedAddress": "Via Al Castello, Vigolo Vattaro, Altopiano della Vigolana, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38057, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Via del Dos di Miola, 13 38042, BASELGA DI PINE', Trentino, Italy": {
+    "Latitude": 46.1282448,
+    "Longitude": 11.2474529,
+    "MatchedAddress": "Scuola dell'infanzia di Miola, 13, Via del Dòs di Miola, Gardizzola, Marini, Miola, Baselga di Piné, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38042, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Alla Villa Wolf - Rovere, 4 38045, CIVEZZANO, Trentino, Italy": {
+    "Latitude": 46.0903711,
+    "Longitude": 11.1943072,
+    "MatchedAddress": "Via alla Villa Wolf, Roveré, Civezzano, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38057, Italia",
+    "MatchType": "service",
+    "MatchClass": "highway"
+  },
+  "Via Conti Spaur, 2 38010, TERRE D'ADIGE, Trentino, Italy": {
+    "Latitude": 46.1507857,
+    "Longitude": 11.0972537,
+    "MatchedAddress": "Scuola dell'infanzia di Zambana \"Girotondo\", 2, Via Conti Spaur, Maso San Valentino, Zambana, Terre d'Adige, Comunità Rotaliana-Königsberg, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38097, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Localita Lausen, 13 38050, CANAL SAN BOVO, Trentino, Italy": {
+    "Latitude": 46.1514467,
+    "Longitude": 11.734016,
+    "MatchedAddress": "Scuola dell'Infanzia di Canal San Bovo \"Lausen\", 13, loc Lausen, Lausen, Canal San Bovo, Comunità di Primiero, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38050, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Frazione Rizzolaga, 94 38042, BASELGA DI PINE', Trentino, Italy": {
+    "Latitude": 46.1474152,
+    "Longitude": 11.2643998,
+    "MatchedAddress": "Scuola dell'Infanzia di Rizzolaga di Pinè \"Raggio di sole\", 94, Frazione Rizzolaga, Sternigo al Lago, Rizzolaga, Baselga di Piné, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38042, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Delle Sugarine, 38 38121, TRENTO, Trentino, Italy": {
+    "Latitude": 46.1279127,
+    "Longitude": 11.1159785,
+    "MatchedAddress": "Via delle Sugarine, Meano Due, San Lazzaro di Meano, Meano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38121, Italia",
+    "MatchType": "secondary",
+    "MatchClass": "highway"
+  },
+  "Via dei Campi - Centa San Nicolo, 14 38049, ALTOPIANO DELLA VIGOLANA, Trentino, Italy": {
+    "Latitude": 45.9680656,
+    "Longitude": 11.2329045,
+    "MatchedAddress": "Scuola dell'infanzia di Centa San Nicolò, 14, Via dei Campi, Centa San Nicolò, Pian dei Pradi, Altopiano della Vigolana, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38049, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Venezia, 1 38050, TENNA, Trentino, Italy": {
+    "Latitude": 46.0130796,
+    "Longitude": 11.2667153,
+    "MatchedAddress": "1, Via Venezia, Tenna, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38050, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Alla Formigheta, 4 38121, TRENTO, Trentino, Italy": {
+    "Latitude": 46.089937,
+    "Longitude": 11.1324322,
+    "MatchedAddress": "Scuola dell'infanzia \"Arcobaleno\", 4, Via alla Formigheta, Maderno, Argentario, Martignano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38121, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Dei Solteri, 24 38121, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0876274,
+    "Longitude": 11.1208986,
+    "MatchedAddress": "Nido d'Infanzia \"La Trottola\", 24, Via dei Solteri, Solteri, Centro Storico - Piedicastello, Martignano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38121, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Piazza Municipio - Grumes, 10 38030, ALTAVALLE, Trentino, Italy": {
+    "Latitude": 46.2213474,
+    "Longitude": 11.294237,
+    "MatchedAddress": "10, Piazza Municipio, Villa Alta, Grumes, Altavalle, Comunità della Valle di Cembra, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38092, Italia",
+    "MatchType": "public",
+    "MatchClass": "building"
+  },
+  "Via Telvana, 4 38045, CIVEZZANO, Trentino, Italy": {
+    "Latitude": 46.0911818,
+    "Longitude": 11.1785965,
+    "MatchedAddress": "Via Telvana, Orzano, Civezzano, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38057, Italia",
+    "MatchType": "unclassified",
+    "MatchClass": "highway"
+  },
+  "Localita Melta, 14 38121, TRENTO, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Piazza Scuole, 3 38030, CAPRIANA, Trentino, Italy": {
+    "Latitude": 46.2627581,
+    "Longitude": 11.3386322,
+    "MatchedAddress": "Piazza delle scuole, Carbonare, Capriana, Comunità territoriale della Val di Fiemme, Provincia di Trento, Trentino-Alto Adige/Südtirol, Italia",
+    "MatchType": "square",
+    "MatchClass": "place"
+  },
+  "Via Giardino - Vattaro, 7 38049, ALTOPIANO DELLA VIGOLANA, Trentino, Italy": {
+    "Latitude": 45.9935369,
+    "Longitude": 11.2198423,
+    "MatchedAddress": "Scuola dell'infanzia di Vattaro, 7, Via Giardino, Vattaro, Altopiano della Vigolana, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38049, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Localita Pintarei, 9 38050, SANT'ORSOLA TERME, Trentino, Italy": {
+    "Latitude": 46.1084417,
+    "Longitude": 11.3023874,
+    "MatchedAddress": "Località Pintarei, Pintarei, Predaroneri, Sant'Orsola Terme, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38057, Italia",
+    "MatchType": "unclassified",
+    "MatchClass": "highway"
+  },
+  "Via Vittorino da Feltre, 24 38043, BEDOLLO, Trentino, Italy": {
+    "Latitude": 46.1574705,
+    "Longitude": 11.289471,
+    "MatchedAddress": "Scuola dell'infanzia di Piazze, 24, Via Vittorino da Feltre, Fabbrica, Piazze, Bedollo, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38043, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "building"
+  },
+  "Via Alle Scuole - Bosentino, 12 38049, ALTOPIANO DELLA VIGOLANA, Trentino, Italy": {
+    "Latitude": 46.0019046,
+    "Longitude": 11.2239973,
+    "MatchedAddress": "Scuola dell'Infanzia di Bosentino, 12, Via alle Scuole, Maso Tòfoi, Bosentino, Altopiano della Vigolana, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38049, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Nazionale, 71 38050, IMER, Trentino, Italy": {
+    "Latitude": 46.15062,
+    "Longitude": 11.7979281,
+    "MatchedAddress": "Scuola dell'Infanzia di Imer, 71, Via Nazionale, Pezze, Imer, Comunità di Primiero, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38050, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Frazione Casatta, 54 38040, VALFLORIANA, Trentino, Italy": {
+    "Latitude": 46.2491804,
+    "Longitude": 11.3435915,
+    "MatchedAddress": "Scuola dell'infanzia di Casatta, 54, Strada Provinciale 71 Fersina - Avisio, Casatta, Valfloriana, Comunità territoriale della Val di Fiemme, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38040, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "building"
+  },
+  "Via Segherie, 64/C 38030, CASTELLO-MOLINA DI FIEMME, Trentino, Italy": {
+    "Latitude": 46.272211,
+    "Longitude": 11.42372,
+    "MatchedAddress": "Via Segherie, Molina di Fiemme, Castello-Molina di Fiemme, Comunità territoriale della Val di Fiemme, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38099, Italia",
+    "MatchType": "secondary",
+    "MatchClass": "highway"
+  },
+  "Maso Ronca, 9 38050, FIEROZZO - VLARÖTZ, Trentino, Italy": {
+    "Latitude": 46.1118261,
+    "Longitude": 11.3181812,
+    "MatchedAddress": "Kindergòrtn \"Himblring\" - Scuola dell'Infanzia \"Himblring\", 9, Runker - Maso Ronca, Mitterpèrg - San Felice, Fierozzo - Vlarotz, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38050, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Ammiraglio Bettolo, 21 38050, BIENO, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Venezia, 16/A 38053, CASTELLO TESINO, Trentino, Italy": {
+    "Latitude": 46.0631135,
+    "Longitude": 11.632389,
+    "MatchedAddress": "Scuola dell'Infanzia di Castello Tesino, 16/A, Via Venezia, Sottomolizza, Castello Tesino, Comunità Valsugana e Tesino, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38053, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Delle Scuole, 9 38030, GIOVO, Trentino, Italy": {
+    "Latitude": 46.1589396,
+    "Longitude": 11.1422824,
+    "MatchedAddress": "Scuola dell'infanzia di Giovo \"Il pellicano\", 9, Via delle Scuole, Mosana, Palù, Giovo, Comunità della Valle di Cembra, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38030, Italia",
+    "MatchType": "yes",
+    "MatchClass": "building"
+  },
+  "Via Madruzzo, 24 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0628449,
+    "Longitude": 11.1202316,
+    "MatchedAddress": "Liceo Scientifico \"Leonardo da Vinci\", 24, Via Cardinale Cristoforo Madruzzo, Le Albere, San Giuseppe - Santa Chiara, Sardagna, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Via Laviosa Zambotti - Fondo, 24 38020, BORGO D'ANAUNIA, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Canestrini, 7 38028, NOVELLA, Trentino, Italy": {
+    "Latitude": 46.4206135,
+    "Longitude": 11.0878481,
+    "MatchedAddress": "Via Antonio Canestrini, Santo Stefano, Arsio, Cloz, Novella, Comunità della Val di Non, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38028, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Via Roma, 15 38079, TIONE DI TRENTO, Trentino, Italy": {
+    "Latitude": 46.0339593,
+    "Longitude": 10.7267173,
+    "MatchedAddress": "Via Roma, Ville, Tione di Trento, Comunità delle Giudicarie, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38079, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Via Monsignor Caproni, 1 38056, LEVICO TERME, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Giusti, 56 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0587268,
+    "Longitude": 11.1174971,
+    "MatchedAddress": "Scuola dell'infanzia Maso Ginocchio - Collodi, 56, Via Giuseppe Giusti, San Pio X, San Giuseppe - Santa Chiara, Sardagna, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via al Casteler, 1 38057, PERGINE VALSUGANA, Trentino, Italy": {
+    "Latitude": 46.0743947,
+    "Longitude": 11.2497909,
+    "MatchedAddress": "Via al Casteler, Centrale, Serso, Pergine Valsugana, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38057, Italia",
+    "MatchType": "unclassified",
+    "MatchClass": "highway"
+  },
+  "Via S Maria, 58 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8846112,
+    "Longitude": 11.0427987,
+    "MatchedAddress": "Via Santa Maria, Santa Maria, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "secondary",
+    "MatchClass": "highway"
+  },
+  "Via Conci, 10 38123, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0387141,
+    "Longitude": 11.13826,
+    "MatchedAddress": "Via Enrico Conci, Villazzano Tre, Madonna Bianca, Oltrefersina, San Rocco, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38123, Italia",
+    "MatchType": "primary",
+    "MatchClass": "highway"
+  },
+  "Corso Verona, 109 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8747828,
+    "Longitude": 11.032805,
+    "MatchedAddress": "Scuola dell'infanzia di Lizzanella, 109, Corso Verona, Lizzanella, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Zambra, 3 38121, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0930769,
+    "Longitude": 11.1168018,
+    "MatchedAddress": "Istituto d'Arte \"Alessandro Vittoria\", 3, Via Valentina Zambra, Centochiavi, Centro Storico - Piedicastello, Martignano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38121, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Vicolo S Maria Maddalena, 16 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0683926,
+    "Longitude": 11.1263065,
+    "MatchedAddress": "16, Vicolo Santa Maria Maddalena, Centro storico, Centro Storico - Piedicastello, Vela, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Generale Dalla Chiesa - Bezzecca, 2 38067, LEDRO, Trentino, Italy": {
+    "Latitude": 45.8970492,
+    "Longitude": 10.7189498,
+    "MatchedAddress": "Scuola dell'Infanzia di Bezzecca - A. Cis, 2, Via Generale Dalla Chiesa, Enguiso, Bezzecca, Ledro, Comunità Alto Garda e Ledro, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38067, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via S Giovanni Nepomuceno, 11 38089, STORO, Trentino, Italy": {
+    "Latitude": 45.8409411,
+    "Longitude": 10.5488701,
+    "MatchedAddress": "11, Via San Giovanni Nepomuceno, Darzo, Storo, Comunità delle Giudicarie, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38089, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via S Antonio, 10 38074, DRO, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Serafini - Preore, 92 38095, TRE VILLE, Trentino, Italy": {
+    "Latitude": 46.0464556,
+    "Longitude": 10.7571279,
+    "MatchedAddress": "Asilo di Preore, 92, Via Filippo Serafini, Cort, Preore, Tre Ville, Comunità delle Giudicarie, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38095, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Fossa, 21 38062, ARCO, Trentino, Italy": {
+    "Latitude": 45.9198496,
+    "Longitude": 10.8639673,
+    "MatchedAddress": "Scuola dell'infanzia di Romarzollo, 21, Via della Fossa, Piscol, Vigne, Arco, Comunità Alto Garda e Ledro, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38062, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "building"
+  },
+  "Piazza Milin - Tiarno di Sopra, 13 38067, LEDRO, Trentino, Italy": {
+    "Latitude": 45.8890269,
+    "Longitude": 10.6696348,
+    "MatchedAddress": "Scuola dell'Infanzia, 13, Piazza Milìn, Tiarno di Sopra, Ledro, Comunità Alto Garda e Ledro, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38067, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Fucina - Zuclo, 12 38079, BORGO LARES, Trentino, Italy": {
+    "Latitude": 46.0338494,
+    "Longitude": 10.7460879,
+    "MatchedAddress": "Via Fucina, Zuclo, Borgo Lares, Comunità delle Giudicarie, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38079, Italia",
+    "MatchType": "unclassified",
+    "MatchClass": "highway"
+  },
+  "Via Balista, 2 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8956769,
+    "Longitude": 11.0319254,
+    "MatchedAddress": "Via Antonio Balista, San Giorgio, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Via Borsieri, 2 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0651705,
+    "Longitude": 11.1196611,
+    "MatchedAddress": "Università Popolare Trentina, 2, Via Giovanni Battista Borsieri, Le Albere, San Giuseppe - Santa Chiara, Sardagna, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Via Valle, 4 38050, NOVALEDO, Trentino, Italy": {
+    "Latitude": 46.022271,
+    "Longitude": 11.3652526,
+    "MatchedAddress": "Scuola dell'Infanzia di Novaledo \"Don Evaristo Forrer\", 4, Via Valle, Margoni, Novaledo, Comunità Valsugana e Tesino, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38050, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Viale Dei Colli, 17 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8906933,
+    "Longitude": 11.0477335,
+    "MatchedAddress": "Istituto Formazione Professionale Alberghiero - Rovereto, 17, Viale dei Colli, Campolongo, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Via Molaren, 29 38050, MEZZANO, Trentino, Italy": {
+    "Latitude": 46.1630679,
+    "Longitude": 11.8178119,
+    "MatchedAddress": "Collegio salesiano \"Santa Croce\", 29, Via Molaren, Collegio Santa Croce, Mezzano, Comunità di Primiero, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38050, Italia",
+    "MatchType": "yes",
+    "MatchClass": "building"
+  },
+  "Strada Tita Piaz - Pozza di Fassa, 13 38036, SAN GIOVANNI DI FASSA - SEN JAN, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Piazza S Teresa Verzeri, 4 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0673976,
+    "Longitude": 11.1197254,
+    "MatchedAddress": "Istituto Sacro Cuore, 4, Piazza Santa Teresa Verzeri, Centro storico, Centro Storico - Piedicastello, Vela, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Via Pasqui, 10 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.898382,
+    "Longitude": 11.0365486,
+    "MatchedAddress": "Croce Rossa Italiana - Rovereto, 10, Via Pasqui, Brione, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "ambulance_station",
+    "MatchClass": "emergency"
+  },
+  "Via Asilo, 1 38052, CALDONAZZO, Trentino, Italy": {
+    "Latitude": 45.993217,
+    "Longitude": 11.2634003,
+    "MatchedAddress": "scuola dell'infanzia di Caldonazzo, 1, Via Asilo, Caldonazzo, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38052, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via della Prepositura, 2 38098, SAN MICHELE ALL'ADIGE, Trentino, Italy": {
+    "Latitude": 46.1923056,
+    "Longitude": 11.1334456,
+    "MatchedAddress": "2, Via della Prepositura, San Michele all'Adige, Comunità Rotaliana-Königsberg, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38098, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Piazza Di Fiera, 4 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0643888,
+    "Longitude": 11.1241178,
+    "MatchedAddress": "Istituto Pavoniano Artigianelli per le Arti Grafiche, 4, Piazza di Fiera, San Giuseppe, San Giuseppe - Santa Chiara, Vela, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Frazione Piazza di Terragnolo, 14 38060, TERRAGNOLO, Trentino, Italy": {
+    "Latitude": 45.8785112,
+    "Longitude": 11.148003,
+    "MatchedAddress": "Frazione Peltreri, Peltreri, Piazza, Terragnolo, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38060, Italia",
+    "MatchType": "secondary",
+    "MatchClass": "highway"
+  },
+  "Via Venezia, 11 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.880017,
+    "Longitude": 11.0331176,
+    "MatchedAddress": "Via Venezia, Lizzanella, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Via Telani, 4 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8945433,
+    "Longitude": 11.0290081,
+    "MatchedAddress": "Via Giuseppe Telani, San Giorgio, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Via Livenza, 27 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8684014,
+    "Longitude": 11.0300697,
+    "MatchedAddress": "Via Livenza, Lizzana, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Via Volta, 1 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8851321,
+    "Longitude": 11.0294889,
+    "MatchedAddress": "Via Alessandro Volta, Borgo Sacco, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "service",
+    "MatchClass": "highway"
+  },
+  "Via Prati, 35 38064, FOLGARIA, Trentino, Italy": {
+    "Latitude": 45.9301425,
+    "Longitude": 11.2474174,
+    "MatchedAddress": "35, Via Giovanni Prati, Nosellari, Folgaria, Magnifica Comunità degli Altipiani Cimbri, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38064, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "building"
+  },
+  "Frazione Gionghi, 38046, LAVARONE, Trentino, Italy": {
+    "Latitude": 45.9396536,
+    "Longitude": 11.2750315,
+    "MatchedAddress": "Frazione Gionghi, Gasperi, Gionghi, Lavarone, Magnifica Comunità degli Altipiani Cimbri, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38046, Italia",
+    "MatchType": "primary",
+    "MatchClass": "highway"
+  },
+  "Via Mazzini - Prundle, 7 38040, LUSERNA - LUSÉRN, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Piazza Marconi, 85 38064, FOLGARIA, Trentino, Italy": {
+    "Latitude": 45.9150117,
+    "Longitude": 11.1728015,
+    "MatchedAddress": "Piazza Guglielmo Marconi, Folgaria, Magnifica Comunità degli Altipiani Cimbri, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38064, Italia",
+    "MatchType": "pedestrian",
+    "MatchClass": "highway"
+  },
+  "Via Delle Prede, 2 38123, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0168257,
+    "Longitude": 11.1054477,
+    "MatchedAddress": "2, Via delle Prede, Ravina Romagnano, Romagnano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38123, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Piazza Garbari, 5 38057, PERGINE VALSUGANA, Trentino, Italy": {
+    "Latitude": 46.0604649,
+    "Longitude": 11.2416648,
+    "MatchedAddress": "5, Piazza Mario Garbari, Fontanabotte, Zivignago, Pergine Valsugana, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38057, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via IV Novembre, 34/A 38010, TERRE D'ADIGE, Trentino, Italy": {
+    "Latitude": 46.1668631,
+    "Longitude": 11.1081153,
+    "MatchedAddress": "34a, Via Quattro Novembre, Maso San Valentino, Nave San Rocco, Terre d'Adige, Comunità Rotaliana-Königsberg, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38097, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Caffaro - Sarche - Calavino, 6 38076, MADRUZZO, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Cavour, 2 38050, CALCERANICA AL LAGO, Trentino, Italy": {
+    "Latitude": 46.0042047,
+    "Longitude": 11.2438023,
+    "MatchedAddress": "Scuola dell'infanzia di Calceranica, 2, Via Cavour, Calceranica al Lago, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38050, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Del Car, 40 38060, RONZO-CHIENIS, Trentino, Italy": {
+    "Latitude": 45.8905885,
+    "Longitude": 10.950371,
+    "MatchedAddress": "Scuola dell'infanzia di Ronzo-Chienis, 40, Via del Car, Ronzo, Prà del Lac, Ronzo-Chienis, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38060, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via De Ferrari, 1 38061, ALA, Trentino, Italy": {
+    "Latitude": 45.7556452,
+    "Longitude": 11.0020974,
+    "MatchedAddress": "Scuola dell'infanzia, 1, Via G.B. De Ferrari, Ala, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38061, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Frazione Larido, 10 38071, BLEGGIO SUPERIORE, Trentino, Italy": {
+    "Latitude": 46.0284656,
+    "Longitude": 10.8225633,
+    "MatchedAddress": "scuola dell'infanzia di Quadra-Cavastra, 10, Frazione Larido, Larido, Cavrasto, Bleggio Superiore, Comunità delle Giudicarie, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38071, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "building"
+  },
+  "Via Fedrigotti, 9 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8858868,
+    "Longitude": 11.0205248,
+    "MatchedAddress": "Scuola dell'infanzia di Borgo Sacco, 9, Via Fedrigotti, Borgo Sacco, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Piazza Conciliazione, 3/B 38063, AVIO, Trentino, Italy": {
+    "Latitude": 45.7401305,
+    "Longitude": 10.9538177,
+    "MatchedAddress": "Piazza Conciliazione, Vò Destro, Sabbionara, Avio, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38063, Italia",
+    "MatchType": "pedestrian",
+    "MatchClass": "highway"
+  },
+  "Via Damiano Chiesa, 79 38033, CAVALESE, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via S Floriano, 22 38089, STORO, Trentino, Italy": {
+    "Latitude": 45.8518977,
+    "Longitude": 10.577104,
+    "MatchedAddress": "Scuola equiparata dell'Infanzia \"Isidora Cima\" Storo, 22, Via San Floriano, Storo, Comunità delle Giudicarie, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38089, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Perlaia - Faver, 17 38030, ALTAVALLE, Trentino, Italy": {
+    "Latitude": 46.1810138,
+    "Longitude": 11.2365553,
+    "MatchedAddress": "Scuola dell'infanzia di Faver, 17, Via Perlaia, Faver, Altavalle, Comunità della Valle di Cembra, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38030, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "building"
+  },
+  "Via Mattioli, 13 38023, CLES, Trentino, Italy": {
+    "Latitude": 46.3657256,
+    "Longitude": 11.0314645,
+    "MatchedAddress": "Scuola dell'infanzia, 13, Via Pier Andrea Mattioli, Pez, Dres, Cles, Comunità della Val di Non, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38023, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Piazza delle Nogare, 2 38057, PERGINE VALSUGANA, Trentino, Italy": {
+    "Latitude": 46.0333458,
+    "Longitude": 11.2469787,
+    "MatchedAddress": "Piazza delle Nogare, Ischia, Pergine Valsugana, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, Italia",
+    "MatchType": "square",
+    "MatchClass": "place"
+  },
+  "Via Dell Asilo, 5 38057, PERGINE VALSUGANA, Trentino, Italy": {
+    "Latitude": 46.0503915,
+    "Longitude": 11.2217456,
+    "MatchedAddress": "Scuola dell'infanzia di Susà, 5, Via dell'asilo, Costasavina, Susà, Pergine Valsugana, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38057, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Serafini - Madonna di Campiglio, 13 38070, TRE VILLE, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Marconi - Tuenno, 2 38019, VILLE D'ANAUNIA, Trentino, Italy": {
+    "Latitude": 46.3279309,
+    "Longitude": 11.023414,
+    "MatchedAddress": "Scuola dell'infanzia di Tuenno, 2, Via Marconi, Tuenno, Ville d'Anaunia, Comunità della Val di Non, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38019, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via IV Novembre, 16 38050, MEZZANO, Trentino, Italy": {
+    "Latitude": 46.1555767,
+    "Longitude": 11.809484,
+    "MatchedAddress": "Scuola dell'infanzia di Mezzano, 16, Via IV Novembre, Collegio Santa Croce, Mezzano, Comunità di Primiero, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38050, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via S Giovanni Bosco, 4 38016, MEZZOCORONA, Trentino, Italy": {
+    "Latitude": 46.2163671,
+    "Longitude": 11.1209659,
+    "MatchedAddress": "Scuola dell'infanzia di Mezzocorona, 4, Via San Giovanni Bosco, Monte di Mezzocorona, Mezzocorona, Comunità Rotaliana-Königsberg, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38016, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Localita Tezze - Nago, 38069, NAGO-TORBOLE, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Regolani, 4 38033, CAVALESE, Trentino, Italy": {
+    "Latitude": 46.2915378,
+    "Longitude": 11.4585529,
+    "MatchedAddress": "Scuola dell'infanzia di Cavalese, 4, Via Regolani, Cavalese, Comunità territoriale della Val di Fiemme, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38033, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via S Anna, 9 38121, TRENTO, Trentino, Italy": {
+    "Latitude": 46.2512027,
+    "Longitude": 11.1698375,
+    "MatchedAddress": "9, Via Colli S. Anna, Roveré della Luna, Comunità Rotaliana-Königsberg, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38016, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Grazioli, 2 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0670513,
+    "Longitude": 11.1280341,
+    "MatchedAddress": "Sosi, 2, Via Giuseppe Grazioli, Laste, San Giuseppe - Santa Chiara, Villazzano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "bakery",
+    "MatchClass": "shop"
+  },
+  "Via Gazzoletti - Mogno, 10 38062, ARCO, Trentino, Italy": {
+    "Latitude": 45.9193953,
+    "Longitude": 10.8941424,
+    "MatchedAddress": "10, Via Antonio Gazzoletti, Mogno, Arco, Comunità Alto Garda e Ledro, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38062, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Roma, 68 38064, FOLGARIA, Trentino, Italy": {
+    "Latitude": 45.916239,
+    "Longitude": 11.1708785,
+    "MatchedAddress": "68, Via Roma, Folgaria, Magnifica Comunità degli Altipiani Cimbri, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38064, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Degli Alpini - Taio, 17 38012, PREDAIA, Trentino, Italy": {
+    "Latitude": 46.3215807,
+    "Longitude": 11.0703321,
+    "MatchedAddress": "17, Via degli Alpini, Taio, Predaia, Comunità della Val di Non, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38012, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Del Teatro, 4 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8937076,
+    "Longitude": 11.0420967,
+    "MatchedAddress": "Istituto Tecnico Economico e Tecnologico \"Fontana\", 4, Via del Teatro, Santa Maria, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Via Degasperi - Terlago, 7 38070, VALLELAGHI, Trentino, Italy": {
+    "Latitude": 46.0952586,
+    "Longitude": 11.0443211,
+    "MatchedAddress": "7, Via A. Degasperi, Terlago, Vallelaghi, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38096, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Saibanti, 6 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8878608,
+    "Longitude": 11.0356424,
+    "MatchedAddress": "Scuola Primaria \"La Vela\", 6, Via Bianca Laura Saibanti, Santa Maria, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Via Stoppani, 3 38121, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0772976,
+    "Longitude": 11.1204369,
+    "MatchedAddress": "3, Via Antonio Stoppani, Cristo Re, Centro Storico - Piedicastello, Martignano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38121, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Calzolari - Localita Fontana, 2 38060, BRENTONICO, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Nazionale -Tres, 12 38012, PREDAIA, Trentino, Italy": {
+    "Latitude": 46.3207365,
+    "Longitude": 11.0928273,
+    "MatchedAddress": "12, Via Nazionale, Tres, Predaia, Comunità della Val di Non, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38012, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Localita Lausen, 14 38050, CANAL SAN BOVO, Trentino, Italy": {
+    "Latitude": 46.1547432,
+    "Longitude": 11.7303859,
+    "MatchedAddress": "14, Località Battistoti, 1, Somprà, Canal San Bovo, Comunità di Primiero, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38050, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Delle Ginestre, 23 38066, RIVA DEL GARDA, Trentino, Italy": {
+    "Latitude": 45.8980002,
+    "Longitude": 10.8462385,
+    "MatchedAddress": "Via delle Ginestre, Alboletta, Varone, Riva del Garda, Comunità Alto Garda e Ledro, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38066, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Viale Roma, 61 38056, LEVICO TERME, Trentino, Italy": {
+    "Latitude": 46.0131422,
+    "Longitude": 11.3024797,
+    "MatchedAddress": "Centro Formazione Professionale Opera Armida Barelli, 61, Viale Roma, Selva di Levico, Levico Terme, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38056, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Via Asiago, 14 38123, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0459631,
+    "Longitude": 11.1374869,
+    "MatchedAddress": "Centro Formazione Professionale ENAIP, 14, Via Asiago, Man Sant'Antonio, San Bartolomeo, Oltrefersina, Villazzano, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38123, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Via Durone, 57 38079, TIONE DI TRENTO, Trentino, Italy": {
+    "Latitude": 46.0364673,
+    "Longitude": 10.7311417,
+    "MatchedAddress": "Centro Formazione Professionale ENAIP - Tione di Trento, 57, Via Durone, Pleù, Tione di Trento, Comunità delle Giudicarie, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38079, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Via Setaioli, 5 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8788189,
+    "Longitude": 11.0365866,
+    "MatchedAddress": "Centro Formazione Professionale Opera Armida Barelli - Rovereto, 5, Via Setaioli, Santa Maria, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "school",
+    "MatchClass": "amenity"
+  },
+  "Frazione Anghebeni, 80/A 38060, VALLARSA, Trentino, Italy": {
+    "Latitude": null,
+    "Longitude": null,
+    "MatchedAddress": null,
+    "MatchType": null,
+    "MatchClass": null
+  },
+  "Via Romani, 4 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8814166,
+    "Longitude": 11.0683945,
+    "MatchedAddress": "Scuola dell'infanzia di Rovereto Noriglio, 4, Via Achille Romani, Beccacchè, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Del Mercato, 9/A 38051, BORGO VALSUGANA, Trentino, Italy": {
+    "Latitude": 46.0561983,
+    "Longitude": 11.4549527,
+    "MatchedAddress": "Via del Mercato, Onea, Olle, Borgo Valsugana, Comunità Valsugana e Tesino, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38051, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Via Marconi, 65/A 38098, SAN MICHELE ALL'ADIGE, Trentino, Italy": {
+    "Latitude": 46.1953109,
+    "Longitude": 11.1280672,
+    "MatchedAddress": "65a, Via Guglielmo Marconi, Grumo, San Michele all'Adige, Comunità Rotaliana-Königsberg, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38098, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Vicolo Zandonai, 38060, ISERA, Trentino, Italy": {
+    "Latitude": 45.8846707,
+    "Longitude": 11.0091235,
+    "MatchedAddress": "Vicolo Zandonai, Cornalè, Reviano, Isera, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38060, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Via Mercato - Varena, 22 38030, VILLE DI FIEMME, Trentino, Italy": {
+    "Latitude": 46.3034676,
+    "Longitude": 11.4553915,
+    "MatchedAddress": "Pensione Serenetta, 22, Via Mercato, Varena, Ville di Fiemme, Comunità territoriale della Val di Fiemme, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38030, Italia",
+    "MatchType": "guest_house",
+    "MatchClass": "tourism"
+  },
+  "Via della Cooperazione, 20 38065, MORI, Trentino, Italy": {
+    "Latitude": 45.8467711,
+    "Longitude": 10.9813437,
+    "MatchedAddress": "Via della Cooperazione, Tierno, Mori, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38065, Italia",
+    "MatchType": "unclassified",
+    "MatchClass": "highway"
+  },
+  "Via Ziehl, 5 38056, LEVICO TERME, Trentino, Italy": {
+    "Latitude": 46.0135968,
+    "Longitude": 11.305327,
+    "MatchedAddress": "5, Via Giorgio Ziehl, Selva di Levico, Levico Terme, Comunità Alta Valsugana e Bersntol, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38056, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Castelli, 1 38011, CAVARENO, Trentino, Italy": {
+    "Latitude": 46.4078409,
+    "Longitude": 11.1380967,
+    "MatchedAddress": "1, Via Arrigo Castelli, Cavareno, Comunità della Val di Non, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38028, Italia",
+    "MatchType": "house",
+    "MatchClass": "place"
+  },
+  "Via Senesi, 3 38121, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0813318,
+    "Longitude": 11.1180039,
+    "MatchedAddress": "3, Via Luigi Senesi, Cristo Re, Centro Storico - Piedicastello, Vela, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38121, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  },
+  "Via Udine, 21 38068, ROVERETO, Trentino, Italy": {
+    "Latitude": 45.8848317,
+    "Longitude": 11.0352929,
+    "MatchedAddress": "Via Domenico Udine, Santa Maria, Rovereto, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38068, Italia",
+    "MatchType": "residential",
+    "MatchClass": "highway"
+  },
+  "Via Dos Trento, 86 38122, TRENTO, Trentino, Italy": {
+    "Latitude": 46.0717605,
+    "Longitude": 11.1140586,
+    "MatchedAddress": "Scuola d'Infanzia Provinciale Piedicastello, 86, Via Dòs Trento, Piedicastello, Centro Storico - Piedicastello, Vela, Trento, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38122, Italia",
+    "MatchType": "kindergarten",
+    "MatchClass": "amenity"
+  }
+}

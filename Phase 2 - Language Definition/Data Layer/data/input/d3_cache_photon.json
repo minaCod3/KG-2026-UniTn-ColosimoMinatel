@@ -1,0 +1,891 @@
+{
+  "Asilo Colle Fiorito, ROVERETO": [
+    {
+      "Latitude": 45.8614675,
+      "Longitude": 11.0001877,
+      "MatchedName": "Asilo Colle Fiorito",
+      "MatchedAddress": "Asilo Colle Fiorito, 10, Via Stazione, 38068, Via Stazione, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.86147,
+      "Longitude": 11.000247,
+      "MatchedName": "Asilo Colle Fiorito",
+      "MatchedAddress": "Asilo Colle Fiorito, 10, Via Stazione, 38068, Via Stazione, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Canazei \"Don Simone Micheluzzi de Ciciol\", CANAZEI - CIANACEI": [],
+  "Scuola dell'Infanzia di Cunevo, CONTÁ": [
+    {
+      "Latitude": 45.9279679,
+      "Longitude": 11.0435168,
+      "MatchedName": "Scuola dell'infanzia \"Don Andrea Rainoldi\"",
+      "MatchedAddress": "Scuola dell'infanzia \"Don Andrea Rainoldi\", Piazzale Angheben, 38060, Piazzale Angheben, Pomarolo, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Rallo di Tassullo \"Nuovo germoglio\", VILLE D'ANAUNIA": [
+    {
+      "Latitude": 46.3400785,
+      "Longitude": 11.0454856,
+      "MatchedName": "Scuola dell'infanzia di Rallo di Tassullo\"Nuovo Germoglio\"",
+      "MatchedAddress": "Scuola dell'infanzia di Rallo di Tassullo\"Nuovo Germoglio\", 17, Via Fratelli Carlo-Gioseffo Pinamonti, 38010, Via Fratelli Carlo-Gioseffo Pinamonti, Rallo, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Pellizzano \"Antonio Bontempelli\", PELLIZZANO": [
+    {
+      "Latitude": 46.3095516,
+      "Longitude": 10.7592073,
+      "MatchedName": "Polo Zero Sei - Scuola dell'Infanzia",
+      "MatchedAddress": "Polo Zero Sei - Scuola dell'Infanzia, Via dei Baschenis, 38027, Via dei Baschenis, Pellizzano, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Nogaredo, NOGAREDO": [
+    {
+      "Latitude": 45.9096997,
+      "Longitude": 11.0222786,
+      "MatchedName": "Scuola Materna Nogaredo",
+      "MatchedAddress": "Scuola Materna Nogaredo, Via delle Lavine, 38060, Via delle Lavine, Nogaredo, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.9090753,
+      "Longitude": 11.0220483,
+      "MatchedName": "Scuola primaria Nogaredo",
+      "MatchedAddress": "Scuola primaria Nogaredo, Via Giuseppe Verdi, 38060, Via Giuseppe Verdi, Nogaredo, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.022271,
+      "Longitude": 11.3652526,
+      "MatchedName": "Scuola dell'Infanzia di Novaledo \"Don Evaristo Forrer\"",
+      "MatchedAddress": "Scuola dell'Infanzia di Novaledo \"Don Evaristo Forrer\", 4, Via Valle, 38050, Via Valle, Novaledo, TN, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Calliano \"Matite colorate\", CALLIANO": [
+    {
+      "Latitude": 45.9328456,
+      "Longitude": 11.0950004,
+      "MatchedName": "Scuola dell'infanzia di Calliano \"Matite colorate\"",
+      "MatchedAddress": "Scuola dell'infanzia di Calliano \"Matite colorate\", 33, Via 3 Novembre, 38060, Via 3 Novembre, Calliano, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Rovereto Rione Nord \"Mille colori\", ROVERETO": [],
+  "Scuola dell'Infanzia di Rovereto S.Ilario \"Amici della scuola\", ROVERETO": [
+    {
+      "Latitude": 45.9106968,
+      "Longitude": 11.0402156,
+      "MatchedName": "Scuola dell'infanzia di Rovereto S. ILario \"Amici della scuola\"",
+      "MatchedAddress": "Scuola dell'infanzia di Rovereto S. ILario \"Amici della scuola\", 4, Via Padre Faustino Monti, 38068, Via Padre Faustino Monti, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Monclassico, DIMARO FOLGARIDA": [
+    {
+      "Latitude": 46.3327097,
+      "Longitude": 10.881776,
+      "MatchedName": "Scuola dell'infanzia di Monclassico",
+      "MatchedAddress": "Scuola dell'infanzia di Monclassico, 6, Via Berrera, 38025, Via Berrera, Monclassico, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Rabbi, RABBI": [
+    {
+      "Latitude": 46.369628,
+      "Longitude": 10.8851989,
+      "MatchedName": "Scuola dell'infanzia di Rabbi",
+      "MatchedAddress": "Scuola dell'infanzia di Rabbi, 98, SP98, 38020, SP98, Pracorno, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Romeno \"Città della gioia\", ROMENO": [],
+  "Scuola dell'Infanzia di Rovereto Brione, ROVERETO": [
+    {
+      "Latitude": 45.9106968,
+      "Longitude": 11.0402156,
+      "MatchedName": "Scuola dell'infanzia di Rovereto S. ILario \"Amici della scuola\"",
+      "MatchedAddress": "Scuola dell'infanzia di Rovereto S. ILario \"Amici della scuola\", 4, Via Padre Faustino Monti, 38068, Via Padre Faustino Monti, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.8418121,
+      "Longitude": 11.0070263,
+      "MatchedName": "Scuola dell'infanzia di Marco Rovereto \"G. e A. Rosmini\"",
+      "MatchedAddress": "Scuola dell'infanzia di Marco Rovereto \"G. e A. Rosmini\", 2, Via alla Stazione, 38068, Via alla Stazione, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.8814166,
+      "Longitude": 11.0683945,
+      "MatchedName": "Scuola dell'infanzia di Rovereto Noriglio",
+      "MatchedAddress": "Scuola dell'infanzia di Rovereto Noriglio, 4, Via Achille Romani, 38068, Via Achille Romani, Noriglio, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.8858868,
+      "Longitude": 11.0205248,
+      "MatchedName": "Scuola dell'infanzia di Borgo Sacco",
+      "MatchedAddress": "Scuola dell'infanzia di Borgo Sacco, 9, Via Fedrigotti, 38068, Via Fedrigotti, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Mione Rumo, RUMO": [
+    {
+      "Latitude": 46.437272,
+      "Longitude": 11.029341,
+      "MatchedName": "Scuola dell'infanzia di Mione Rumo",
+      "MatchedAddress": "Scuola dell'infanzia di Mione Rumo, 11, Via da Ronc', 38020, Via da Ronc', Rumo, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Ruffrè, RUFFRE' - MENDOLA": [],
+  "Scuola dell'Infanzia di Sarnonico \"Giardino dei sogni\", SARNONICO": [],
+  "Scuola dell'Infanzia di Trento Gardolo Paludi \"Biancaneve\", TRENTO": [
+    {
+      "Latitude": 46.1049317,
+      "Longitude": 11.1088611,
+      "MatchedName": "Scuola dell'infanzia \"Biancaneve\"",
+      "MatchedAddress": "Scuola dell'infanzia \"Biancaneve\", 9, Via Paludi, 38121, Via Paludi, Gardolo, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Lasino, MADRUZZO": [
+    {
+      "Latitude": 46.0214065,
+      "Longitude": 10.9828881,
+      "MatchedName": "Scuola dell'infanzia di Lasino",
+      "MatchedAddress": "Scuola dell'infanzia di Lasino, 27, Via Doss, 38076, Via Doss, Lasino, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Trento Madonna Bianca \"L'albero del sole\", TRENTO": [
+    {
+      "Latitude": 46.0412471,
+      "Longitude": 11.1395346,
+      "MatchedName": "Scuola d'infanzia \"L'officina degli gnomi\"",
+      "MatchedAddress": "Scuola d'infanzia \"L'officina degli gnomi\", 12, Via Enrico Conci, 38123, Via Enrico Conci, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "SCUOLA PRIMARIA \"DON L. GROSS\" POZZA DI FASSA, SAN GIOVANNI DI FASSA - SEN JAN": [
+    {
+      "Latitude": 46.4294831,
+      "Longitude": 11.6864403,
+      "MatchedName": "Scuola Elementare 'Don Lodovico Gross\"",
+      "MatchedAddress": "Scuola Elementare 'Don Lodovico Gross\", Strada di Bagnes, 38036, Strada di Bagnes, San Giovanni di Fassa, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "COLLEGIO ARCIVESCOVILE C.ENDRICI - TRENTO, TRENTO": [
+    {
+      "Latitude": 46.0612861,
+      "Longitude": 11.1203623,
+      "MatchedName": "Collegio Arcivescovile \"Celestino Endrici\"",
+      "MatchedAddress": "Collegio Arcivescovile \"Celestino Endrici\", 23, Via Monsignor Celestino Endrici, 38122, Via Monsignor Celestino Endrici, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "SCUOLA PRIMARIA CASA SERENA, TRENTO": [
+    {
+      "Latitude": 46.0470158,
+      "Longitude": 10.9846139,
+      "MatchedName": "Scuola Primaria di Calavino",
+      "MatchedAddress": "Scuola Primaria di Calavino, 4, Piazza Santa Maria Assunta, 38076, Piazza Santa Maria Assunta, Calavino, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "SCUOLA SECONDARIA DI PRIMO GRADO ARCIVESCOVILE TRENTO, TRENTO": [
+    {
+      "Latitude": 46.0490539,
+      "Longitude": 11.1330268,
+      "MatchedName": "Scuola Secondaria di Primo Grado \"Othmar Winkler\"",
+      "MatchedAddress": "Scuola Secondaria di Primo Grado \"Othmar Winkler\", 23, Viale degli Olmi, 38122, Viale degli Olmi, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.0530778,
+      "Longitude": 11.1507485,
+      "MatchedName": "Scuola Secondaria di Primo Grado \"Giovanni Pascoli\"",
+      "MatchedAddress": "Scuola Secondaria di Primo Grado \"Giovanni Pascoli\", 24, Via Znojmo, 38123, Via Znojmo, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.0647573,
+      "Longitude": 11.12719,
+      "MatchedName": "Scuola Secondaria di Primo Grado \"Maria Ausiliatrice\"",
+      "MatchedAddress": "Scuola Secondaria di Primo Grado \"Maria Ausiliatrice\", 22, Via Francesco Barbacovi, 38122, Via Francesco Barbacovi, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.0650267,
+      "Longitude": 11.1216822,
+      "MatchedName": "Scuola Secondaria di Primo Grado Giacomo Bresadola",
+      "MatchedAddress": "Scuola Secondaria di Primo Grado Giacomo Bresadola, Via al Torrione, 38122, Via al Torrione, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.059076,
+      "Longitude": 11.1242264,
+      "MatchedName": "Scuola Secondaria di Primo Grado Bronzetti-Segantini",
+      "MatchedAddress": "Scuola Secondaria di Primo Grado Bronzetti-Segantini, 61, Via Vittorio Veneto, 38122, Via Vittorio Veneto, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "SCUOLA PRIMARIA ARCIVESCOVILE TRENTO, TRENTO": [
+    {
+      "Latitude": 46.0723949,
+      "Longitude": 11.1257974,
+      "MatchedName": "Scuola primaria Raffaello Sanzio",
+      "MatchedAddress": "Scuola primaria Raffaello Sanzio, 13, Piazza Raffaello Sanzio, 38122, Piazza Raffaello Sanzio, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.0640561,
+      "Longitude": 11.1535611,
+      "MatchedName": "Scuola Primaria \"Umberto Moggioli\"",
+      "MatchedAddress": "Scuola Primaria \"Umberto Moggioli\", 6, Via dei Rivi, 38123, Via dei Rivi, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.109259,
+      "Longitude": 11.1100403,
+      "MatchedName": "Scuola primaria Sant'Anna",
+      "MatchedAddress": "Scuola primaria Sant'Anna, 3, Via Sant'Anna, 38121, Via Sant'Anna, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.0641092,
+      "Longitude": 11.0972393,
+      "MatchedName": "Scuola Primaria \"A. De Gasperi\"",
+      "MatchedAddress": "Scuola Primaria \"A. De Gasperi\", Via dei Caduti di Sardagna, 38123, Via dei Caduti di Sardagna, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "SCUOLA PRIMARIA OSPEDALE INFANTILE TRENTO, TRENTO": [
+    {
+      "Latitude": 46.0448809,
+      "Longitude": 11.550232,
+      "MatchedName": "Scuola primaria Ospedaletto",
+      "MatchedAddress": "Scuola primaria Ospedaletto, 52, Via Roma, 38050, Via Roma, Ospedaletto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Pomarolo \"Don Rainoldi\", POMAROLO": [
+    {
+      "Latitude": 45.9279679,
+      "Longitude": 11.0435168,
+      "MatchedName": "Scuola dell'infanzia \"Don Andrea Rainoldi\"",
+      "MatchedAddress": "Scuola dell'infanzia \"Don Andrea Rainoldi\", Piazzale Angheben, 38060, Piazzale Angheben, Pomarolo, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Vigolo Vattaro \"Giardino dell'Amicizia\", ALTOPIANO DELLA VIGOLANA": [
+    {
+      "Latitude": 45.9935369,
+      "Longitude": 11.2198423,
+      "MatchedName": "Scuola dell'infanzia di Vattaro",
+      "MatchedAddress": "Scuola dell'infanzia di Vattaro, 7, Via Giardino, 38049, Via Giardino, Vattaro, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.0049884,
+      "Longitude": 11.2047157,
+      "MatchedName": "Scuola d'Infanzia",
+      "MatchedAddress": "Scuola d'Infanzia, Via della Valéta, 38057, Via della Valéta, Altopiano della Vigolana, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Seregnano \"Arcobaleno\", CIVEZZANO": [
+    {
+      "Latitude": 46.0900372,
+      "Longitude": 11.1810164,
+      "MatchedName": "Scuola dell'Infanzia di Civezzano",
+      "MatchedAddress": "Scuola dell'Infanzia di Civezzano, Via Telvana, 38057, Via Telvana, Civezzano, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.9392382,
+      "Longitude": 11.268969,
+      "MatchedName": "Scuola dell'Infanzia di Lavarone \"Casa dell'Arcobaleno\"",
+      "MatchedAddress": "Scuola dell'Infanzia di Lavarone \"Casa dell'Arcobaleno\", Piazza Maria Teresa d'Austria, 38046, Piazza Maria Teresa d'Austria, Lavarone, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.089937,
+      "Longitude": 11.1324322,
+      "MatchedName": "Scuola dell'infanzia \"Arcobaleno\"",
+      "MatchedAddress": "Scuola dell'infanzia \"Arcobaleno\", 4, Via alla Formigheta, 38121, Via alla Formigheta, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Trento Meano \"M. R. Giobatta Partelloni\", TRENTO": [
+    {
+      "Latitude": 46.1253533,
+      "Longitude": 11.1160424,
+      "MatchedName": "Scuola dell'infanzia \"M. R. Giobatta Partelloni\"",
+      "MatchedAddress": "Scuola dell'infanzia \"M. R. Giobatta Partelloni\", 32, Via delle Sugarine, 38121, Via delle Sugarine, Meano, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Civezzano, CIVEZZANO": [
+    {
+      "Latitude": 46.0900372,
+      "Longitude": 11.1810164,
+      "MatchedName": "Scuola dell'Infanzia di Civezzano",
+      "MatchedAddress": "Scuola dell'Infanzia di Civezzano, Via Telvana, 38057, Via Telvana, Civezzano, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Trento Melta di Gardolo \"Il girasole\", TRENTO": [
+    {
+      "Latitude": 46.1007812,
+      "Longitude": 11.1182762,
+      "MatchedName": "Scuola dell'Infanzia \"Il girasole\"",
+      "MatchedAddress": "Scuola dell'Infanzia \"Il girasole\", 14, Via di Melta, 38121, Via di Melta, Melta di Gardolo, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Capriana \"Maddalena Lazzeri\", CAPRIANA": [
+    {
+      "Latitude": 46.2628111,
+      "Longitude": 11.3384844,
+      "MatchedName": "Scuola dell'infanzia di Capriana \"Maddalena Lazzeri\"",
+      "MatchedAddress": "Scuola dell'infanzia di Capriana \"Maddalena Lazzeri\", 3, Piazza delle Scuole, 38030, Piazza delle Scuole, Capriana, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.2625729,
+      "Longitude": 11.3386893,
+      "MatchedName": "Scuola dell'infanzia di Capriana \"Maddalena Lazzeri\"",
+      "MatchedAddress": "Scuola dell'infanzia di Capriana \"Maddalena Lazzeri\", 3, Piazza delle scuole, 38030, Piazza delle scuole, Capriana, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di S. Orsola \"Il girotondo\", SANT'ORSOLA TERME": [
+    {
+      "Latitude": 46.1070798,
+      "Longitude": 11.3024647,
+      "MatchedName": "Scuola dell'infanzia \"Il Girotondo\"",
+      "MatchedAddress": "Scuola dell'infanzia \"Il Girotondo\", 10, Località Pintarei, 38050, Località Pintarei, Sant'Orsola Terme, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Molina di Fiemme, CASTELLO-MOLINA DI FIEMME": [
+    {
+      "Latitude": 46.2740585,
+      "Longitude": 11.4196079,
+      "MatchedName": "Scuola dell'Infanzia",
+      "MatchedAddress": "Scuola dell'Infanzia, Via Asilo, 38099, Via Asilo, Castello-Molina di Fiemme, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Bieno, BIENO": [
+    {
+      "Latitude": 46.0808453,
+      "Longitude": 11.5564712,
+      "MatchedName": "Scuola dell'infanzia di Bieno",
+      "MatchedAddress": "Scuola dell'infanzia di Bieno, 21, Via Ammiraglio Giovanni Bettolo, 38050, Via Ammiraglio Giovanni Bettolo, Bieno, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "SCUOLA SECONDARIA DI PRIMO GRADO \"G. B. LAMPI\" FONDO, BORGO D'ANAUNIA": [],
+  "SCUOLA SECONDARIA DI PRIMO GRADO \"C.A. Martini\" REVO', NOVELLA": [
+    {
+      "Latitude": 46.3939763,
+      "Longitude": 11.0517942,
+      "MatchedName": "Scuola Primaria \"C.A. Martini\" Revò",
+      "MatchedAddress": "Scuola Primaria \"C.A. Martini\" Revò, 7, Via delle Maddalene, 38028, Via delle Maddalene, Revò, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Centro Formazione Professionale UPT - Tione di Trento, TIONE DI TRENTO": [
+    {
+      "Latitude": 46.0364673,
+      "Longitude": 10.7311417,
+      "MatchedName": "Centro Formazione Professionale ENAIP - Tione di Trento",
+      "MatchedAddress": "Centro Formazione Professionale ENAIP - Tione di Trento, 57, Via Durone, 38079, Via Durone, Tione di Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Levico Terme \"Taita Marcos\", LEVICO TERME": [
+    {
+      "Latitude": 46.0122645,
+      "Longitude": 11.3012303,
+      "MatchedName": "Scuola dell'infanzia di Levico centro \"Taita Marcos\"",
+      "MatchedAddress": "Scuola dell'infanzia di Levico centro \"Taita Marcos\", 1, Via M. Caproni, 38056, Via M. Caproni, Levico Terme, TN, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'infanzia di Serso \"Don Ochner ODV\", PERGINE VALSUGANA": [],
+  "Scuola dell'Infanzia di Rovereto \"Clementino Vannetti ODV\", ROVERETO": [
+    {
+      "Latitude": 45.8847016,
+      "Longitude": 11.0437746,
+      "MatchedName": "Scuola dell'Infanzia Clementino Vannetti",
+      "MatchedAddress": "Scuola dell'Infanzia Clementino Vannetti, Viale Schio, 38068, Viale Schio, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Trento Villazzano 3 \"L'officina degli gnomi\", TRENTO": [
+    {
+      "Latitude": 46.0412471,
+      "Longitude": 11.1395346,
+      "MatchedName": "Scuola d'infanzia \"L'officina degli gnomi\"",
+      "MatchedAddress": "Scuola d'infanzia \"L'officina degli gnomi\", 12, Via Enrico Conci, 38123, Via Enrico Conci, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Dro, DRO": [
+    {
+      "Latitude": 45.9587504,
+      "Longitude": 10.909565,
+      "MatchedName": "Scuola dell'infanzia di Dro",
+      "MatchedAddress": "Scuola dell'infanzia di Dro, 10, via sant'antonio, 38074, via sant'antonio, Dro, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Zuclo Bolbeno, BORGO LARES": [],
+  "ISTITUTO DI ISTRUZIONE \"don L.Milani\" - ROVERETO, ROVERETO": [],
+  "Scuola dell'Infanzia di Pera di Fassa \"don Edy Cinzol\", SAN GIOVANNI DI FASSA - SEN JAN": [
+    {
+      "Latitude": 46.4398322,
+      "Longitude": 11.6917823,
+      "MatchedName": "Scuola dell'Infanzia di Pera di Fassa \"Don Edy Cinzol\"",
+      "MatchedAddress": "Scuola dell'Infanzia di Pera di Fassa \"Don Edy Cinzol\", 3, Piaza Antonio Vian, 38036, Piaza Antonio Vian, Pera di Fassa, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Centro Formazione Professionale UPT - Rovereto, ROVERETO": [
+    {
+      "Latitude": 45.8788189,
+      "Longitude": 11.0365866,
+      "MatchedName": "Centro Formazione Professionale Opera Armida Barelli - Rovereto",
+      "MatchedAddress": "Centro Formazione Professionale Opera Armida Barelli - Rovereto, 5, Via Setaioli, 38068, Via Setaioli, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.8918946,
+      "Longitude": 11.0348162,
+      "MatchedName": "Centro di Istruzione Scolastica e di Formazione Professionale G.Veronesi",
+      "MatchedAddress": "Centro di Istruzione Scolastica e di Formazione Professionale G.Veronesi, Via Sighele, 38068, Via Sighele, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "college",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Terragnolo Piazza, TERRAGNOLO": [
+    {
+      "Latitude": 45.8788557,
+      "Longitude": 11.1508923,
+      "MatchedName": "Scuola primaria \"N. Valduga\" Terragnolo",
+      "MatchedAddress": "Scuola primaria \"N. Valduga\" Terragnolo, 18, 38060, Piazza, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Rovereto Rione Sud \"Il giardino incantato\", ROVERETO": [],
+  "Scuola dell'Infanzia di Rovereto San Giorgio \"Don A. Rossaro\", ROVERETO": [
+    {
+      "Latitude": 45.8943143,
+      "Longitude": 11.029096,
+      "MatchedName": "Don Antonio Rossaro",
+      "MatchedAddress": "Don Antonio Rossaro, Via Giuseppe Telani, 38068, Via Giuseppe Telani, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Rovereto Lizzana \"Girogirotondo\", ROVERETO": [
+    {
+      "Latitude": 45.9106968,
+      "Longitude": 11.0402156,
+      "MatchedName": "Scuola dell'infanzia di Rovereto S. ILario \"Amici della scuola\"",
+      "MatchedAddress": "Scuola dell'infanzia di Rovereto S. ILario \"Amici della scuola\", 4, Via Padre Faustino Monti, 38068, Via Padre Faustino Monti, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.8418121,
+      "Longitude": 11.0070263,
+      "MatchedName": "Scuola dell'infanzia di Marco Rovereto \"G. e A. Rosmini\"",
+      "MatchedAddress": "Scuola dell'infanzia di Marco Rovereto \"G. e A. Rosmini\", 2, Via alla Stazione, 38068, Via alla Stazione, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.8814166,
+      "Longitude": 11.0683945,
+      "MatchedName": "Scuola dell'infanzia di Rovereto Noriglio",
+      "MatchedAddress": "Scuola dell'infanzia di Rovereto Noriglio, 4, Via Achille Romani, 38068, Via Achille Romani, Noriglio, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.8858868,
+      "Longitude": 11.0205248,
+      "MatchedName": "Scuola dell'infanzia di Borgo Sacco",
+      "MatchedAddress": "Scuola dell'infanzia di Borgo Sacco, 9, Via Fedrigotti, 38068, Via Fedrigotti, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Rovereto Fucine, ROVERETO": [
+    {
+      "Latitude": 45.8850484,
+      "Longitude": 11.0288675,
+      "MatchedName": "Scuola Infanzia Fucine",
+      "MatchedAddress": "Scuola Infanzia Fucine, Via Galileo Galilei, 38068, Via Galileo Galilei, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Lavarone \"Casa dell'Arcobaleno\", LAVARONE": [
+    {
+      "Latitude": 45.9392382,
+      "Longitude": 11.268969,
+      "MatchedName": "Scuola dell'Infanzia di Lavarone \"Casa dell'Arcobaleno\"",
+      "MatchedAddress": "Scuola dell'Infanzia di Lavarone \"Casa dell'Arcobaleno\", Piazza Maria Teresa d'Austria, 38046, Piazza Maria Teresa d'Austria, Lavarone, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Luserna, LUSERNA - LUSÉRN": [
+    {
+      "Latitude": 45.9223287,
+      "Longitude": 11.3237326,
+      "MatchedName": "Khindargart Lusérn - Scuola dell'Infanzia di Luserna",
+      "MatchedAddress": "Khindargart Lusérn - Scuola dell'Infanzia di Luserna, 7, Prünndle - Via Giuseppe Mazzini, 38040, Prünndle - Via Giuseppe Mazzini, Lusérn - Luserna, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "SCUOLA SECONDARIA DI PRIMO GRADO \"P. RELLA\" FOLGARIA, FOLGARIA": [
+    {
+      "Latitude": 45.91476,
+      "Longitude": 11.1726187,
+      "MatchedName": "Scuola Secondaria di primo grado \"Pia Rella\"",
+      "MatchedAddress": "Scuola Secondaria di primo grado \"Pia Rella\", 85, Piazza G.Marconi, 38064, Piazza G.Marconi, Folgaria, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Sarche, MADRUZZO": [
+    {
+      "Latitude": 46.0471639,
+      "Longitude": 10.9511242,
+      "MatchedName": "Scuola dell'infanzia di Sarche",
+      "MatchedAddress": "Scuola dell'infanzia di Sarche, Via Caffaro, 38076, Via Caffaro, Madruzzo, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Sabbionara, AVIO": [
+    {
+      "Latitude": 45.7400487,
+      "Longitude": 10.9531537,
+      "MatchedName": "Scuola dell'infanzia di Sabbionara",
+      "MatchedAddress": "Scuola dell'infanzia di Sabbionara, 3, Piazza Conciliazione, 38063, Piazza Conciliazione, Sabbionara, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Masi di Cavalese, CAVALESE": [
+    {
+      "Latitude": 46.2915378,
+      "Longitude": 11.4585529,
+      "MatchedName": "Scuola dell'infanzia di Cavalese",
+      "MatchedAddress": "Scuola dell'infanzia di Cavalese, 4, Via Regolani, 38033, Via Regolani, Cavalese, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.2835024,
+      "Longitude": 11.4853625,
+      "MatchedName": "Scuola primaria Masi Cavalese",
+      "MatchedAddress": "Scuola primaria Masi Cavalese, 27, Via Chiesa, 38033, Via Chiesa, Cavalese, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Ischia di Pergine, PERGINE VALSUGANA": [],
+  "Scuola dell'Infanzia di Madonna di Campiglio, TRE VILLE": [
+    {
+      "Latitude": 46.1327108,
+      "Longitude": 11.1349304,
+      "MatchedName": "Scuola dell'infanzia di Vigo Cortesano",
+      "MatchedAddress": "Scuola dell'infanzia di Vigo Cortesano, 3, Via Madonna dei Prati, 38121, Via Madonna dei Prati, Vigo Meano, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.7904453,
+      "Longitude": 11.8179346,
+      "MatchedName": "Scuola dell'Infanzia di Liedolo",
+      "MatchedAddress": "Scuola dell'Infanzia di Liedolo, Piazza Madonna della Cintura, 31020, Piazza Madonna della Cintura, San Zenone degli Ezzelini, Veneto, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.0344681,
+      "Longitude": 10.7261342,
+      "MatchedName": "Scuola dell'infanzia di Tione di Trento \"don Giovanni Failoni\"",
+      "MatchedAddress": "Scuola dell'infanzia di Tione di Trento \"don Giovanni Failoni\", 4, Piazza Cesare Battisti, 38079, Piazza Cesare Battisti, Tione di Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.3400785,
+      "Longitude": 11.0454856,
+      "MatchedName": "Scuola dell'infanzia di Rallo di Tassullo\"Nuovo Germoglio\"",
+      "MatchedAddress": "Scuola dell'infanzia di Rallo di Tassullo\"Nuovo Germoglio\", 17, Via Fratelli Carlo-Gioseffo Pinamonti, 38010, Via Fratelli Carlo-Gioseffo Pinamonti, Rallo, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Nago, NAGO-TORBOLE": [],
+  "Centro Formazione Professionale \"Centromoda Canossa\", TRENTO": [
+    {
+      "Latitude": 46.067033,
+      "Longitude": 11.1272071,
+      "MatchedName": "Centro Formazione Professionale \"CentroModa Canossa\"",
+      "MatchedAddress": "Centro Formazione Professionale \"CentroModa Canossa\", 2, Via Giuseppe Grazioli, 38122, Via Giuseppe Grazioli, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "SCUOLA SECONDARIA DI PRIMO GRADO BRENTONICO, BRENTONICO": [
+    {
+      "Latitude": 45.8067936,
+      "Longitude": 10.7867173,
+      "MatchedName": "Scuola primaria e secondaria di primo grado Mons. D. Comboni",
+      "MatchedAddress": "Scuola primaria e secondaria di primo grado Mons. D. Comboni, Via Luigi Einaudi, 25010, Via Luigi Einaudi, Limone sul Garda, Lombardia, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.142124,
+      "Longitude": 11.1946939,
+      "MatchedName": "Scuola primaria e secondaria di primo grado Albiano",
+      "MatchedAddress": "Scuola primaria e secondaria di primo grado Albiano, 10, Via Alessandro Manzoni, 38041, Via Alessandro Manzoni, Albiano, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.1792579,
+      "Longitude": 11.8304484,
+      "MatchedName": "Scuola secondaria di primo grado \"L. Negrelli\" - Fiera di Primiero",
+      "MatchedAddress": "Scuola secondaria di primo grado \"L. Negrelli\" - Fiera di Primiero, 2, Via G. A. Scopoli, 38054, Via G. A. Scopoli, Fiera di Primiero, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.1563563,
+      "Longitude": 11.8093876,
+      "MatchedName": "Scuola secondaria di primo grado Santa Croce Mezzano",
+      "MatchedAddress": "Scuola secondaria di primo grado Santa Croce Mezzano, 29, Via Molaren, 38050, Via Molaren, Mezzano, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.0490539,
+      "Longitude": 11.1330268,
+      "MatchedName": "Scuola Secondaria di Primo Grado \"Othmar Winkler\"",
+      "MatchedAddress": "Scuola Secondaria di Primo Grado \"Othmar Winkler\", 23, Viale degli Olmi, 38122, Viale degli Olmi, Trento, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "SCUOLA PRIMARIA BRENTONICO, BRENTONICO": [
+    {
+      "Latitude": 45.8370797,
+      "Longitude": 10.9517035,
+      "MatchedName": "Scuola materna",
+      "MatchedAddress": "Scuola materna, Via Antonio Sartori, 38060, Via Antonio Sartori, Brentonico, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.8195018,
+      "Longitude": 10.9568808,
+      "MatchedName": "Scuola Media",
+      "MatchedAddress": "Scuola Media, Via Traversa, 38060, Via Traversa, Brentonico, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.8164049,
+      "Longitude": 10.9554987,
+      "MatchedName": "Scuola materna",
+      "MatchedAddress": "Scuola materna, Via Mantova, 38060, Via Mantova, Brentonico, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Riva \"Rione 2 giugno\", RIVA DEL GARDA": [
+    {
+      "Latitude": 45.8971056,
+      "Longitude": 10.8465125,
+      "MatchedName": "Scuola dell'infanzia di Riva Rione due giugno",
+      "MatchedAddress": "Scuola dell'infanzia di Riva Rione due giugno, 31, Via delle Ginestre, 38066, Via delle Ginestre, Riva del Garda, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.8828757,
+      "Longitude": 10.849324,
+      "MatchedName": "Scuola materna Rione 2 Giugno",
+      "MatchedAddress": "Scuola materna Rione 2 Giugno, Via Christoph H. Von Hartungen, 38066, Via Christoph H. Von Hartungen, Riva del Garda, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Anghebeni \"Il sorriso di Andrea\", VALLARSA": [],
+  "Centro Formazione Professionale UPT - Borgo Valsugana, BORGO VALSUGANA": [
+    {
+      "Latitude": 46.0494388,
+      "Longitude": 11.4586815,
+      "MatchedName": "Centro di formazione professionale ENAIP - Borgo Valsugana",
+      "MatchedAddress": "Centro di formazione professionale ENAIP - Borgo Valsugana, 15a, Via Giamaolle, 38051, Via Giamaolle, Borgo Valsugana, TN, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.0493998,
+      "Longitude": 11.4578825,
+      "MatchedName": "Centro di formazione professionale ENAIP - Borgo Valsugana",
+      "MatchedAddress": "Centro di formazione professionale ENAIP - Borgo Valsugana, 15a, Via Giamaolle, 38051, Via Giamaolle, Borgo Valsugana, TN, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Isera, ISERA": [
+    {
+      "Latitude": 45.8843827,
+      "Longitude": 11.0086124,
+      "MatchedName": "Scuola dell'infanzia di Isera",
+      "MatchedAddress": "Scuola dell'infanzia di Isera, Vicolo Zandonai, 38060, Vicolo Zandonai, Isera, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'infanzia di Daiano-Varena, VILLE DI FIEMME": [
+    {
+      "Latitude": 46.3012679,
+      "Longitude": 11.4473636,
+      "MatchedName": "Scuola Elementare",
+      "MatchedAddress": "Scuola Elementare, Via Colonia, 38099, Via Colonia, Ville di Fiemme, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 46.3035568,
+      "Longitude": 11.4559213,
+      "MatchedName": "Scuola primaria Varena",
+      "MatchedAddress": "Scuola primaria Varena, 20, Via Mercato, 38030, Via Mercato, Varena, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Tierno Mori \"Il girasole\", MORI": [
+    {
+      "Latitude": 45.8460141,
+      "Longitude": 10.9804574,
+      "MatchedName": "Scuola dell'Infanzia di Tierno Mori \"Il girasole\"",
+      "MatchedAddress": "Scuola dell'Infanzia di Tierno Mori \"Il girasole\", 18, Via della Cooperazione, 38065, Via della Cooperazione, Mori, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    }
+  ],
+  "Scuola dell'Infanzia di Rovereto \"C. Battisti\", ROVERETO": [
+    {
+      "Latitude": 45.9106968,
+      "Longitude": 11.0402156,
+      "MatchedName": "Scuola dell'infanzia di Rovereto S. ILario \"Amici della scuola\"",
+      "MatchedAddress": "Scuola dell'infanzia di Rovereto S. ILario \"Amici della scuola\", 4, Via Padre Faustino Monti, 38068, Via Padre Faustino Monti, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.8418121,
+      "Longitude": 11.0070263,
+      "MatchedName": "Scuola dell'infanzia di Marco Rovereto \"G. e A. Rosmini\"",
+      "MatchedAddress": "Scuola dell'infanzia di Marco Rovereto \"G. e A. Rosmini\", 2, Via alla Stazione, 38068, Via alla Stazione, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "school",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.8814166,
+      "Longitude": 11.0683945,
+      "MatchedName": "Scuola dell'infanzia di Rovereto Noriglio",
+      "MatchedAddress": "Scuola dell'infanzia di Rovereto Noriglio, 4, Via Achille Romani, 38068, Via Achille Romani, Noriglio, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    },
+    {
+      "Latitude": 45.8858868,
+      "Longitude": 11.0205248,
+      "MatchedName": "Scuola dell'infanzia di Borgo Sacco",
+      "MatchedAddress": "Scuola dell'infanzia di Borgo Sacco, 9, Via Fedrigotti, 38068, Via Fedrigotti, Rovereto, Trentino-Alto Adige/Südtirol, Italia",
+      "MatchType": "kindergarten",
+      "MatchClass": "amenity"
+    }
+  ]
+}
